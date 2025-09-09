@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Aishvariya Shrivastawa Portfolio </title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://kit.fontawesome.com/a934fdf5c1.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <nav>
+      <img src="portfoliologo1.png" alt="logo"  class="logo" >
+         <ul  id="sidemenu">
+           <li><a href="#top"> Home </a></li>
+           <li><a href="#About"> About</a> </li>
+           <li><a href="#Services"> Services </a> </li>
+           <li><a href="#Project"> Project </a></li>
+           <li><a href="#Contact"> Contact Me </a></li>
+           <i class="fa-solid fa-xmark"  onclick="closemenu()"></i>
+        </ul>
+           <i class="fa-solid fa-bars" onclick="openmenu()"></i>
+    </nav>
+
+                                      <!-- header section -->
+
+    <div id="header">
+      <div class="container">
+        <div class="header-text">
+          <div class="devinfo">
+            <div class="hello"> Hii I am  </div>
+            <div class="name"> Aishvariya Shrivastawa  </div>
+            <div class="About"> Frontend developer, NCC Cadet </div>
+               <a href="#Contact"> <button class="btn">Contact Me</button> </a>
+           </div>
+               <div class="devpic"><img src="aish1.jpg"  alt="Aishvariya Shrivastawa"></div> 
+        </div>
+     </div>
+    </div>
+
+                                           <!-- About -->
+
+     <div id="About">
+       <div class="container">
+         <div class="row">
+          <div class="about-col-1">
+             <img src="aish2.jpg" alt="aish pic" class="picture">
+          </div>
+          <div class="about-col-2">
+            <h1 class="subtitle">About Me</h1>
+              <p class="paragraph">Hii, I’m Aishvariya Shrivastawa I am a frontend developer passionate about creating, designing and developing modern, responsive, and user-friendly websites. I love learning new technologies and working on creative projects.</p>
+                <div class="tab-titles">
+                  <p class="tab-links  active-link" onclick="opentab('Skills')">Skills</p>
+                  <p class="tab-links"onclick="opentab('Education')">Education</p>
+                  <p class="tab-links"onclick="opentab('Technical Skills')">Technical Skills</p>
+                </div>
+                <div class="tab-contents  active-tab" id="Skills">
+                  <ul>
+                     <li><span>UI/UX</span><br>Designing clean interfaces and smooth user experiences for better engagement.</li>
+                     <li><span>Responsive Design</span><br> Ensuring websites adapt seamlessly to all devices- mobile, tablet, and desktop.</li>
+                     <li><span>Web Development</span><br>Building modern, fast, and functional websites using the latest technologies.</li>
+                  </ul>
+                </div>
+
+                <div class="tab-contents" id="Education">
+                  <ul>
+                    <li><span>2022-2026</span><br>B.tech(CS) from Shri RamSwaroop Memorial University - 8.23 CGPA</li>
+                    <li><span>2020-2022</span><br> 12th standard from Himalayan Public SChool - 75 Percent</li>
+                    <li><span>2020</span><br> 10th standard from Himalayan Public SChool - 88.6 Percent</li>
+                  </ul>
+                </div>
+
+                <div class="tab-contents" id="Technical Skills">
+                    <ul>
+                        <li><span>Web Technologies</span><br>HTML, CSS, JavaScript</li>
+                        <li><span>Programming Languages</span><br> Python, Java</li>
+                        <li><span>Technology</span><br>AI - (ML, DL)</li>
+                        <li><span>Tools</span><br>VS Code, Canva, GitHub </li>
+                    </ul>
+                </div>
+
+
+            </div>
+          </div>
+       </div>
+    </div>
+
+                                                 <!-- Services -->
+
+            <div id="Services">
+            <div class="container">
+                <h1 class="subtitle">Services</h1>
+                <div class="Services-list">
+                     <div>
+                               <!-- fontawesome code  -->
+                             <i class="fa-solid fa-code"></i>                 
+                     <h2>Responsive Designing</h2>
+                    <p>I create modern and fully responsive websites that look perfect on mobiles, tablets, and desktops. My focus is to deliver fast, lightweight, and user-friendly designs that adapt smoothly across all screen sizes.</p>
+                    <a href="https://aishshrivastawa12.github.io/CodeAlpha_Image-gallery/"> See more </a>  
+                     </div>
+
+                     <div>
+                          <i class="fa-solid fa-crop-simple"></i>
+                     <h2>UI/UX</h2>
+                    <p>I design clean, intuitive, and user-friendly interfaces that make digital experiences simple and enjoyable. Every layout is built with usability, accessibility, and visual consistency in mind, ensuring a smooth experience for users.</p>
+                    <a href="https://aishshrivastawa12.github.io/CodeAlpha_Calculator/"> See more </a>
+                     </div>
+
+                     <div>
+                        <i class="fa-brands fa-app-store"></i>
+                     <h2>Frontend Developement</h2>
+                    <p>I build modern and interactive frontends using the latest technologies. From smooth animations to fast loading speed, my goal is to create engaging websites that not only look good but also provide an excellent user experience.</p>
+                    <a href="https://madhu707kumari.github.io/Car-rental-project/"> See more </a>
+                     </div>
+                </div>
+            </div>
+            </div>
+
+                                     <!-- project -->
+
+    <div id="Project">
+      <div class="container">
+        <h1 class="subtitle">Project</h1>
+            <div class="work-list">
+
+                                    <!-- work1 -->
+              <div class="work">
+                <img src="Car Rental App Pic.png" alt="work1">
+                    <div class="layer">
+                       <h3>Car Rental Project</h3>
+                       <p>I developed a responsive Car Rental Web Application that allows users to browse available cars, view details, and make bookings through an interactive interface. The frontend was built using HTML, CSS, JavaScript ensuring a modern and user-friendly experience. The application features responsive layouts, interactive booking pages, and a clean design that works smoothly across all devices.
+                       This project enhanced my skills in frontend development and responsive UI design. It also gave me hands-on practice in structuring real-world applications where user interaction and smooth navigation are essential.</p>
+                            <div class="projectlink">
+                                <a href="https://madhu707kumari.github.io/Car-rental-project/"><i class="fa-solid fa-globe"></i></a>  
+                                <a href="https://github.com/Madhu707kumari/Car-rental-project.git"><i class="fa-solid fa-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                                                <!-- work2 -->
+                        <div class="work">
+                            <img src="Image Gallery Pic.png" alt="work2">
+                            <div class="layer">
+                                <h3> Image Gallery </h3>
+                                 <p>I developed a fully responsive Image Gallery using HTML, CSS, and JavaScript. The gallery allows users to browse images in a clean grid layout with smooth hover effects and category-based filtering.It adapts seamlessly to mobile, tablet, and desktop devices, ensuring a great viewing experience on all screen sizes. This project helped me strengthen my understanding of DOM manipulation, responsive layouts, and interactive UI design.</p>
+                        <div class="projectlink">
+                             <a href="https://aishshrivastawa12.github.io/CodeAlpha_Image-gallery/"><i class="fa-solid fa-globe"></i></a>
+                             <a href="https://github.com/AishShrivastawa12/CodeAlpha_Image-gallery.git "><i class="fa-solid fa-link"></i></a>
+                             </div>
+                            </div>
+                        </div>
+                                             <!-- work3 -->
+                        <div class="work">
+                            <img src="Calculator pic.png" alt="work3">
+                            <div class="layer">
+                                <h3>Calculator</h3>
+                                 <p>I created an interactive Calculator application with HTML, CSS, and JavaScript. The calculator performs basic arithmetic operations with a clean, easy-to-use interface. It was designed to be responsive, ensuring usability across devices. Through this project, I gained hands-on experience in handling user input, JavaScript functions, and implementing real-time interactions in a web application.</p>
+                            <div class="projectlink">
+                                <a href="https://aishshrivastawa12.github.io/CodeAlpha_Calculator/"><i class="fa-solid fa-globe"></i></a>
+                                <a href="https://github.com/AishShrivastawa12/CodeAlpha_Calculator.git "><i class="fa-solid fa-link"></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    
+                    </div>
+                    <!-- <a href="#"  class="btn">See more</a> -->
+                </div>
+            </div>
+            
+                                      <!-- Contact -->
+            
+        <div id="Contact">
+            <div class="container">
+                <div class="row">
+                    <div class="Contact-left">
+                        <div class="content">
+                        <h1 class="subtitle">Contact Me</h1>
+                        <p> <i class="fa-solid fa-paper-plane"></i> aishvariyashrivastawa@gmail.com</p>
+                        <p> <i class="fa-solid fa-phone"></i> 8709506861</p>
+                        <div class="Social-icons">
+                            <a href="https://www.linkedin.com/in/aishvariya-shrivastawa-79a1b12b8"><i class="fa-brands fa-square-linkedin"></i></a>
+                            <a href="https://github.com/AishShrivastawa12"><i class="fa-brands fa-github"></i></a>
+                            <a href="https://www.facebook.com/shreya.shrivastawa.2025"><i class="fa-brands fa-facebook"></i></a>
+                            <a href="https://www.instagram.com/aishrivastava/"><i class="fa-brands fa-square-instagram"></i></a>
+                        </div>
+                        </div>
+                        <a href="Aishvariya new resume.pdf"  download  class="btn btn2" target="_blank">Download CV</a>
+                    </div>
+                    <div class="Contact-right">
+                        <form name="submit-to-google-sheet">
+                            <input type="text"  name="Name"  placeholder="Your Name"  required>
+                            <input type="email"  name="Email"  placeholder="Your Email"  required>
+                            <textarea name="Message" rows="6" placeholder="Your Message"></textarea>
+                            <button type="submit" class="btn btn2">Submit</button>
+                        </form>
+                        <span id="msg"></span>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p> © <span id="year"></span> Aishvariya Shrivastawa<i class="fa-solid fa-heart"></i>| Portfolio Website </p>
+            </div>
+        </div>
+
+
+
+                               <!-- About.js -->
+        <script>
+            var tablinks = document.getElementsByClassName("tab-links");
+            var tabcontents = document.getElementsByClassName("tab-contents");
+
+              function opentab(tabname){
+                for(tablink of tablinks){
+                    tablink.classList.remove("active-link");
+                }
+                     for(tabcontent of tabcontents){
+                    tabcontent.classList.remove("active-tab");
+                    }
+              event.currentTarget.classList.add("active-link");
+              document.getElementById(tabname).classList.add("active-tab");
+              }
+        </script>
+
+                                         <!-- contact.js -->
+             <script>
+              document.getElementById("year").textContent = new Date().getFullYear();
+             </script>
+
+            <script>
+                const scriptURL = 'https://script.google.com/macros/s/AKfycbyXX3KzL019THe2vUXiUh3n6bOqlnLw0sAO3JLI6tSxx_azNVNuehFxr7CShMpJhxIGEw/exec'
+                const form = document.forms['submit-to-google-sheet']
+                const msg = document.getElementById("msg")
+
+              form.addEventListener('submit', e => {
+               e.preventDefault()
+              msg.innerHTML = "⏳ Sending..."  
+             fetch(scriptURL, { method: 'POST', body: new FormData(form)})
+             .then(response => {
+              msg.innerHTML = "✅ Message sent successfully!"
+             setTimeout(() => msg.innerHTML = "", 5000)
+            form.reset()
+             })
+            .catch(error => {
+             msg.innerHTML = "❌ Error! Please try again."
+             console.error('Error!', error.message)
+          })
+       })
+     </script>
+
+
+                                    <!-- for sidebar -->
+        <script>
+            var sidemenu = document.getElementById("sidemenu");
+                    function openmenu(){
+                        sidemenu.style.right = "0";
+                    }
+
+                    function closemenu(){
+                        sidemenu.style.right = "-200px";
+                    }
+        </script>
+    </body>
+    </html>
